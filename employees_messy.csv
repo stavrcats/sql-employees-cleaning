@@ -1,0 +1,253 @@
+employee_id,full_name,email,phone,department,manager,hire_date,salary,is_active
+1177,Stelios Vlachos,stelios.vlachos@acme-demo.example,6921726761,Sales,Kostas Zervas,2013-09-06,"1,800",0
+1202,GIORGOS ANTONIOU,giorgos.antoniou@acme-demo.example,6925033237,IT,Anna Vlachos,2015-01-21,€2200,TRUE
+1197,Petros Ioannou,petros.ioannou@acme-demo.example,6923477352,Sales,Kostas Zervas,2016-07-03,1550,1
+1119,"Antoniou, Dimitra",dimitra.antoniou@acme-demo.example,6941616707,hr,Eleni Markou,2017-04-05,1950,N
+1027,  Petros Vlachos ,petros.vlachos@acme-demo.example,6968985753,Finance,Petros Raptis,2012-02-25,2600,1
+1096,"DIMITRIOU, GIORGOS",giorgos.dimitriou@acme-demo.example,6957028383,Human Resources,Eleni Markou,2019-01-31,1700€,1
+1049,"Zervas, Eleni",eleni.zervas@acme-demo.example,6989906764,,Kostas Zervas,11/02/2023,1550,0
+1070,  Petros Nikolaou ,petros.nikolaou@acme-demo.example,6948874765,IT,Anna Vlachos,2015-11-14,3050,1
+1220,Maria Georgiou,maria.georgiou@acme-demo.example,6983439536,Logistics,Sofia Pappas,2022-08-11,1250,Yes
+1143,"Ioannou, Kostas",KOSTAS.IOANNOU@ACME-DEMO.EXAMPLE ,6928432512,Finance,Petros Raptis,2013-01-19,"1,900",1
+1061,Nikos Antoniou,nikos.antoniou@acme-demo.example,6978475368,Sales,Kostas Zervas,2018-04-06,2200,1
+1081,Dimitra Nikolaou,dimitra.nikolaou@acme-demo.example,6975690695,Finance,Petros Raptis,2020-08-27,1800,Y
+1204,  ANNA MARKOU ,anna.markou@acme-demo.example,6984113014,Logistics,Sofia Pappas,2021-12-03,2050,1
+1134,"Dimitriou, Petros",petros.dimitriou@acme-demo.example,6929638427,FINANCE,Petros Raptis,25/02/2021,2200,1
+1014,  Giorgos Ioannou ,giorgos.ioannou@acme-demo.example,6967-300245,Human Resources,Eleni Markou,2018-01-14,1500,1
+1150,KATERINA NIKOLAOU,katerina.nikolaou@acme-demo.example,6944120548,H.R.,Eleni Markou,2023-06-23,1550,1
+1105,Sofia Markou,sofia.markou@acme-demo.example,6901129893,Sales,Kostas Zervas,24 Nov 2017,2450,1
+1024,"Raptis, Katerina",katerina.raptis@acme-demo.example,6973043201,Human Resources,Eleni Markou,2021-02-01,1600,0
+1133,Giorgos Dimitriou,,6965087251,IT,Anna Vlachos,2014-09-11,3500,1
+1110,Petros Georgiou,PETROS.GEORGIOU@ACME-DEMO.EXAMPLE ,6959302690,Finance,Petros Raptis,2018-12-04,2150,1
+1183,Stelios Ioannou,stelios.ioannou@acme-demo.example,6982687671,Sales,Kostas Zervas,18/06/2013,2250,1
+1223,"Nikolaou, Giorgos",giorgos.nikolaou@acme-demo.example,6984954007,Human Resources,Eleni Markou,2016-02-13,1600,1
+1004,Katerina Georgiou,,6968145384, Sales,Kostas Zervas,2018-03-28,2300,1
+1182,Nikos Vlachos,nikos.vlachos@acme-demo.example,6956904146,finance ,Petros Raptis,2017-11-10,2600.00,1
+1043,Yannis Nikolaou,yannis.nikolaou@acme-demo.example,6916993895,H.R.,Eleni Markou,2019-04-05,1400,1
+1085,Nikos Antoniou,nikos.antoniou@acme-demo.example,6972398881,IT,Anna Vlachos,2014-10-13,"3,250",1
+1136,KATERINA ZERVAS,katerina.zervas@acme-demo.example,6917358480,IT,Anna Vlachos,2017-02-07,2800,1
+1084,Yannis Ioannou,yannis.ioannou@acme-demo.example,6931237965,Logistics,Sofia Pappas,2012-08-06,1500,1
+1100,Yannis  Raptis,,6969124332,IT,Anna Vlachos,17 Aug 2017,3500,1
+1057,Petros Vlachos,petros.vlachos@acme-demo.example,6957211793,it,Anna Vlachos,2019-08-02,2450,0
+1201,Petros Pappas,petros.pappas@acme-demo.example,6961622132,Human Resources,Eleni Markou,2012-09-26,2150,No
+1166,GIORGOS IOANNOU,giorgos.ioannou@acme-demo.example,690397281,LOGISTICS,Sofia Pappas,2022-06-17,1850,1
+1002,Anna Nikolaou,anna.nikolaou@acme-demo.example,6979290810,Human Resources,Eleni Markou,19 Nov 2020,1450,1
+1172,Maria Antoniou,maria.antoniou@acme-demo.example,6988705691,IT,Anna Vlachos,2017-03-01,3300,1
+1058,SOFIA DIMITRIOU,sofia.dimitriou@acme-demo.example,+30 695 2954826, Sales,Kostas Zervas,2015-05-19,2550,1
+1018,Sofia Raptis,sofia.raptis@acme-demo.example,6911-465697,human resources,Eleni Markou,2013-10-19,1500,0
+1159,SOFIA ANTONIOU,sofia.antoniou@acme-demo.example,+30 694 0930652,IT,Anna Vlachos,2018-01-01,3200,Y
+1144,Kostas Antoniou,kostas.antoniou@acme-demo.exmaple,6906806158,finance ,Petros Raptis,2012-06-29,2250,TRUE
+1104,Anna Pappas,anna.pappas@acme-demo.example,6997252909,Finance,Petros Raptis,2013-03-06,2550,0
+1128,Yannis Dimitriou,yannis.dimitriou@acme-demo.example,6958733552,I.T.,Anna Vlachos,2018-05-29,3100,1
+1097,Maria Georgiou,maria.georgiou@acme-demo.example,+30 696 2576123,IT,Anna Vlachos,21 Feb 2018,2800,1
+1005,Nikos Raptis,nikos.raptis@acme-demo.example,6946100330,hr,Eleni Markou,2014-06-02,2000,0
+1007,Giorgos Georgiou,giorgos.georgiou@acme-demo.example,6972837832,Human Resources,Eleni Markou,2022-06-05,,0
+1015,Nikos Antoniou,nikos.antoniou@acme-demo.example,6989290075,FINANCE,Petros Raptis,2019-06-04,2300,1
+1229,ANNA RAPTIS,anna.raptis@acme-demo.example,6987686134,Human Resources,Eleni Markou,2022-08-15,2100,1
+1208,Maria Antoniou,maria.antoniou@acme-demo.example,6974952529,Information Technology,Anna Vlachos,2020-04-13,3550,0
+1234,Katerina Vlachos,katerina.vlachos@acme-demo.example,6921907788,Sales,Kostas Zervas,2021-06-02,1750,false
+1240,Kostas Raptis,kostas.raptis@acme-demo.example,6937503701,IT,Anna Vlachos,2019-02-22,2450.00,1
+1051,Katerina Nikolaou,katerina.nikolaou@acme-demo.example,6905609513,Sales,Kostas Zervas,2020-09-29,"2,500",0
+1209,Sofia Markou,sofia.markou@acme-demo.example,6957392788,Logistics,Sofia Pappas,2017-10-01,1900,1
+1171,  Nikos Pappas ,nikos.pappas@acme-demo.example,6928685631,IT,Anna Vlachos,2013-05-20,€3450,1
+1227,KATERINA GEORGIOU,katerina.georgiou@acme-demo.example,6938966340,IT,Anna Vlachos,2012-06-29,2750,1
+1045,Kostas Dimitriou,kostas.dimitriou@acme-demo.example,6959034453, Sales,Kostas Zervas,2012-03-27,1450,0
+1008,Katerina Zervas,katerina.zervas@acme-demo.example,693049403,human resources,Eleni Markou,2031-06-01,2000,0
+1089,Maria Pappas,maria.pappas@acme-demo.example,6991756996,FINANCE,Petros Raptis,2023-02-27,2200,1
+1225,Sofia Vlachos,sofia.vlachos@acme-demo.example,+30 693 9,Logistics,Sofia Pappas,2021-01-14,1550,1
+1191,"Antoniou, Anna",anna.antoniou@acme-demo.example,+30 692 0692881,finance ,Petros Raptis,2013-07-10,1650,0
+1071,Petros Ioannou,petros.ioannou@acme-demo.example,6926-884030,Sales,Kostas Zervas,2016-11-16,"1,350",0
+1222,Nikos Zervas,,6988498608,,Kostas Zervas,2021-04-30,2050,1
+1192,Dimitra Nikolaou,dimitra.nikolaou@acme-demo.example,6931627317,Human Resources,Eleni Markou,11 Mar 2023,1950,1
+1091,  Kostas Pappas  ,kostas.pappas@acme-demo.example,6995491317,IT,Anna Vlachos,2020-06-11,3150,1
+1052,Stelios Vlachos,stelios.vlachos@acme-demo.example,6981723910,Information Technology,Anna Vlachos,07/01/2013,2550,false
+1211,Petros Markou,petros.markou@acme-demo.example,6976479970,Sales,Kostas Zervas,2012-01-14,2350,1
+1161,Kostas Pappas,kostas.pappas@acme-demo.example,6927152785,Logistics,Sofia Pappas,2012-07-09,"1,750",0
+1158,  Nikos Dimitriou,nikos.dimitriou@acme-demo.example,6976-369371,hr,Eleni Markou,2031-06-01,2100,Yes
+1237,"Nikolaou, Giorgos",giorgos.nikolaou@acme-demo.example,6903407090,hr,Eleni Markou,2013-12-03,1550,TRUE
+1088,Maria Nikolaou,maria.nikolaou@acme-demo.example,6996258243,Logistics,Sofia Pappas,26/08/2014,1800,1
+1006,  SOFIA ZERVAS  ,sofia.zervas@acme-demo.example,6945145061,Sales,Kostas Zervas,2016-06-14,1400,1
+1050,Yannis Dimitriou,YANNIS.DIMITRIOU@ACME-DEMO.EXAMPLE ,6974844003,IT,Anna Vlachos,2031-06-01,3450,Y
+1162,Katerina Raptis,katerina.raptis@acme-demo.example,6966381017,H.R.,Eleni Markou,2012-06-20,1750,0
+1160,Sofia  Zervas,sofia.zervas@acme-demo.example,6991817315,IT,Anna Vlachos,2014-04-16,2850,1
+1213,Yannis Zervas,yannis.zervas@acme-demo.example,6981658017,Human Resources,Eleni Markou,2016-05-15,1800,0
+1215,"Georgiou, Eleni",eleni.georgiou@acme-demo.example,6900857961,Sales,Kostas Zervas,2017-06-22,1750,1
+1188,Anna Markou,anna.markou@acme-demo.example,6982918289,Finance,Petros Raptis,2015-08-04,"2,200",Yes
+1110,PETROS GEORGIOU,PETROS.GEORGIOU@ACME-DEMO.EXAMPLE ,6959302690,Finance,Petros Raptis,2018-12-04,2150,1
+1151,Petros Ioannou,petros.ioannou@acme-demo.example,6937431187,Logistics,Sofia Pappas,2021-07-28,1200€,0
+1033,Dimitra Raptis,dimitra.raptis@acme-demo.example,6921876643,Human Resources,Eleni Markou,2014-02-02,2150,No
+1111,Yannis Raptis,yannis.raptis@acme-demo.example,6936603653,Finance,Petros Raptis,2020-10-23,,1
+1214,Eleni Dimitriou,ELENI.DIMITRIOU@ACME-DEMO.EXAMPLE ,6953374234,IT,Anna Vlachos,2023-04-13,3400,1
+1238,  Kostas Ioannou ,kostas.ioannou@acme-demo.example,6953750794,LOGISTICS,Sofia Pappas,2019-03-19,1750,1
+1185,Eleni Vlachos,eleni.vlachos@acme-demo.example,+30 693 2338951,Information Technology,Anna Vlachos,2014-03-11,2750,Yes
+1216,Nikos Dimitriou,nikos.dimitriou@acme-demo.example,6942949206,IT,Anna Vlachos,2018-12-19,3000,0
+1153,Nikos Zervas,nikos.zervas@acme-demo.example,6909771138,Finance,Petros Raptis,2020-09-18,2550,1
+1056,Anna Zervas,anna.zervas@acme-demo.example,6938411283,hr,Eleni Markou,2014-04-19,1450,1
+1169,Nikos  Ioannou,nikos.ioannou@acme-demo.example,6965738298,Information Technology,Anna Vlachos,2014-07-04,3500,1
+1147,Petros Zervas,petros.zervas@acme-demo.example,6976766836,Logistics,Sofia Pappas,2014-09-21,1350,TRUE
+1067,Stelios Pappas,stelios.pappas@acme-demo.example,6923262536,Human Resources,Eleni Markou,2021-06-06,2050,0
+1125,Maria Nikolaou,maria.nikolaou@acme-demo.example,6975702934,Logistics,Sofia Pappas,2018-12-03,1600,1
+1065,Stelios Zervas,stelios.zervas@acme-demo.example,6978576555,Finance,Petros Raptis,2016-12-10,2700,1
+1116,Maria Ioannou,maria.ioannou@acme-demo.example,6903466782,Finance,Petros Raptis,11/11/2014,2400,1
+1152,  Giorgos Georgiou ,giorgos.georgiou@acme-demo.example,6925215053,sales,Kostas Zervas,22/06/2013,1350,1
+1200,  Kostas Antoniou,kostas.antoniou@acme-demo.example,6926353648,Human Resources,Eleni Markou,2020-09-06,1500,1
+1106,Maria  Dimitriou,maria.dimitriou@acme-demo.example,6998497182,Sales,Kostas Zervas,2019-01-19,1350,false
+1186,Giorgos Raptis,giorgos.raptis@acme-demo.example,6951494135,finance ,Petros Raptis,2019-04-11,2150,Y
+1148,DIMITRA PAPPAS,dimitra.pappas@acme-demo.example,6949090528,LOGISTICS,Sofia Pappas,2022-01-08,1900,0
+1190,Yannis Antoniou,yannis.antoniou@acme-demo.example,6991401913,Finance,Petros Raptis,2014-06-22,1700,Yes
+1023,Katerina Antoniou,katerina.antoniou@acme-demo.example,6910490495,Logistics,Sofia Pappas,09/03/2019,1900,1
+1157,Anna Vlachos,anna.vlachos@acme-demo.example,6915863791,Finance,Petros Raptis,2014-10-09,2400,1
+1048,Kostas Markou,kostas.markou@acme-demo.example,6989171890,LOGISTICS,Sofia Pappas,2021-04-28,2000,0
+1194,Yannis  Vlachos,yannis.vlachos@acme-demo.example,6918201144,Logistics,Sofia Pappas,2015-10-20,1700,1
+1140,Nikos Markou,NIKOS.MARKOU@ACME-DEMO.EXAMPLE ,6915084376,sales,Kostas Zervas,2016-09-17,1300,Y
+1063,Yannis  Raptis,yannis.raptis@acme-demo.example,6974038082,finance ,Petros Raptis,2014-01-05,1850,1
+1139,Petros Raptis,petros.raptis@acme-demo.example,6928114508,,Eleni Markou,2012-08-07,1650€,1
+1135,Nikos Markou,nikos.markou@acme-demo.example,6912504992,IT,Anna Vlachos,2021-09-14,3350,1
+1141,Dimitra Georgiou,dimitra.georgiou@acme-demo.example,6949009235,Sales,Kostas Zervas,2021-02-28,1900,0
+1150,Katerina Nikolaou,katerina.nikolaou@acme-demo.example,6944120548,H.R.,Eleni Markou,2023-06-23,1550,1
+1126,  Anna Ioannou  ,anna.ioannou@acme-demo.example,6986038781,Finance,Petros Raptis,2012-01-08,2400,1
+1210,Eleni  Antoniou,eleni.antoniou@acme-demo.example,6925410578,Finance,Petros Raptis,2021-01-19,2450,1
+1164,Katerina Vlachos,katerina.vlachosacme-demo.example,6920550156,H.R.,Eleni Markou,06/07/2022,,1
+1066,Petros Vlachos,petros.vlachos@acme-demo.example,6965061780,Logistics,Sofia Pappas,2013-01-13,1300,1
+1231,Maria Zervas,maria.zervas@acme-demo.example,6919636436,IT,Anna Vlachos,2017-10-26,3150,1
+1009,YANNIS RAPTIS,yannis.raptis@acme-demo.example,6937409546,,Eleni Markou,2015-04-13,1450,1
+1060,Nikos Dimitriou,nikos.dimitriou@acme-demo.example,6947542355,Finance,Petros Raptis,2013-10-31,265000,1
+1029,Maria Vlachos,,6947031602,IT,Anna Vlachos,14/06/2021,3550,1
+1227,Katerina Georgiou,katerina.georgiou@acme-demo.example,6938966340,IT,Anna Vlachos,2012-06-29,2750,1
+1090,Petros Vlachos,petros.vlachos@acme-demo.example,6991-858866,Sales,Kostas Zervas,2014-08-19,1950,1
+1149,Kostas Dimitriou,KOSTAS.DIMITRIOU@ACME-DEMO.EXAMPLE ,6978602713,Logistics,Sofia Pappas,2016-03-22,1700,1
+1145,Maria Nikolaou,maria.nikolaou@acme-demo.example,6995673762,IT,Anna Vlachos,2014-06-06,2000,1
+1087,Petros Pappas,petros.pappas@acme-demo.example,6946990236,sales,Kostas Zervas,2015-02-06,"1,550",0
+1129,"Georgiou, Nikos",nikos.georgiou@acme-demo.example,6978702967,Human Resources,Eleni Markou,2014-07-12,1850,1
+1032,Yannis Vlachos,yannis.vlachos@acme-demo.example,6980960808,Finance,Petros Raptis,2014-07-25,2250,0
+1098,Nikos Ioannou,nikos.ioannou@acme-demo.example,698445819,IT,Anna Vlachos,2017-04-12,"2,350",1
+1178,"Georgiou, Kostas",kostas.georgiou@acme-demo.example,6916481316,Human Resources,Eleni Markou,2014-07-16,1950,1
+1096,"Dimitriou, Giorgos",giorgos.dimitriou@acme-demo.example,6957028383,Human Resources,Eleni Markou,2019-01-31,1700€,1
+1077,Sofia Vlachos,sofia.vlachos@acme-demo.example,6970392468,Finance,Petros Raptis,2014-07-17,€2050,1
+1022,Petros Antoniou,petros.antoniou@acme-demo.example,6921774366,Human Resources,Eleni Markou,2018-03-17,1500,0
+1112,Dimitra Nikolaou,dimitra.nikolaou@acme-demo.example,+30 693 9747772, Sales,Kostas Zervas,22/12/2020,1600,0
+1082,Katerina Raptis,katerina.raptis@acme-demo.example,6953547186,Logistics,Sofia Pappas,2017-11-05,1200,Y
+1181,Sofia Raptis,sofia.raptis@acme-demo.example,6999759276,Logistics,Sofia Pappas,2022-02-26,1800,1
+1064,Maria Zervas,MARIA.ZERVAS@ACME-DEMO.EXAMPLE ,6951415102,Human Resources,Eleni Markou,2013-11-19,1850,1
+1165,Nikos Dimitriou,nikos.dimitriou@acme-demo.example,6993218844,Logistics,Sofia Pappas,2013-07-08,"1,350",1
+1132,Petros Raptis,PETROS.RAPTIS@ACME-DEMO.EXAMPLE ,6964662021,Finance,Petros Raptis,2018-01-29,2000,1
+1036,Petros Raptis,petros.raptis@acme-demo.example,6986066892,human resources,Eleni Markou,07/06/2016,1800,1
+1062,Nikos Antoniou,nikos.antoniou@acme-demo.example,696963956,IT,Anna Vlachos,2020-02-24,1850,TRUE
+1218,Giorgos Raptis,giorgos.raptis@acme-demo.example,6965742041,Human Resources,Eleni Markou,27/07/2023,1600,1
+1011,YANNIS NIKOLAOU,yannis.nikolaou@acme-demo.example,6943933283,Sales,Kostas Zervas,16 Jun 2015,€1550,0
+1173,Stelios Raptis,stelios.raptis@acme-demo.example,6995439905,Information Technology,Anna Vlachos,2020-03-14,2550,Yes
+1232,Petros Raptis,petros.raptis@acme-demo.example,6919559744,Human Resources,Eleni Markou,2020-10-10,1700,0
+1083,  Dimitra Antoniou ,dimitra.antoniou@acme-demo.example,6948483598,I.T.,Anna Vlachos,2015-07-21,2100,1
+1168,Stelios Zervas,STELIOS.ZERVAS@ACME-DEMO.EXAMPLE ,6961748066,Finance,Petros Raptis,2012-08-21,€2050,Yes
+1118,Nikos Dimitriou,nikos.dimitriou@acme-demo.example,6920079041,IT,Anna Vlachos,2016-11-02,2900,1
+1235,Yannis Pappas,YANNIS.PAPPAS@ACME-DEMO.EXAMPLE ,6901048253,it,Anna Vlachos,2021-09-13,2900,0
+1217,SOFIA PAPPAS,sofia.pappas@acme-demo.example,+30 697 3650027,Logistics,Sofia Pappas,27/01/2023,1600,1
+1221,  Sofia Georgiou  ,SOFIA.GEORGIOU@ACME-DEMO.EXAMPLE ,6948863637,IT,Anna Vlachos,20/12/2019,1950,Y
+1054,Katerina Raptis,katerina.raptis@acme-demo.example,6942371848,Sales,Kostas Zervas,2015-01-27,1850,1
+1107,  Anna Ioannou  ,anna.ioannou@acme-demo.example,6905675302,Finance,Petros Raptis,2022-03-12,2350,0
+1079,Stelios Antoniou,stelios.antoniou@acme-demo.example,6912912223,Sales,Kostas Zervas,25 Jan 2014,1900,0
+1078,KOSTAS ZERVAS,kostas.zervas@acme-demo.example,6933615449,Logistics,Sofia Pappas,2017-10-01,1300,0
+1127,Anna Antoniou,anna.antoniou@acme-demo.example,6936232259,Human Resources,Eleni Markou,2019-01-11,1400,0
+1189,Anna Pappas,anna.pappas@acme-demo.example,6983775538,Sales,Kostas Zervas,2020-02-19,2500,1
+1046,  Yannis Nikolaou ,yannis.nikolaou@acme-demo.example,6987316901,logistics,Sofia Pappas,2020-09-26,1300,TRUE
+1205,Eleni  Antoniou,,6979759770,Logistics,Sofia Pappas,2018-08-08,1350.00,1
+1053,Petros Georgiou,petros.georgiou@acme-demo.example,6982157267,Finance,Petros Raptis,2020-01-01,1650,1
+1224,   Sofia Georgiou  ,SOFIA.GEORGIOU@ACME-DEMO.EXAMPLE ,6908104797,Sales,Kostas Zervas,2017-08-31,1600,Yes
+1121,Stelios Antoniou,stelios.antoniou@acme-demo.example,6979484061,Sales,Kostas Zervas,2015-05-20,"2,550",1
+1221,  Sofia Georgiou  ,SOFIA.GEORGIOU@ACME-DEMO.EXAMPLE ,6948863637,IT,Anna Vlachos,20/12/2019,1950,Y
+1010,Nikos Georgiou,NIKOS.GEORGIOU@ACME-DEMO.EXAMPLE ,6909-559729,Finance,Petros Raptis,13/06/2017,2500,No
+1142,"Antoniou, Stelios",stelios.antoniou@acme-demo.example,6975441591,Logistics,Sofia Pappas,2020-03-06,1600,1
+1028,Stelios Georgiou,stelios.georgiou@acme-demo.example,6914854058,Finance,Petros Raptis,2020-10-01,1950,1
+1020,Anna Pappas,,6993825773,IT,Anna Vlachos,2015-03-19,2750,1
+1195,  Sofia Pappas ,sofia.pappas@acme-demo.example,+30 699 1051363,Finance,Petros Raptis,2023-08-28,1850,0
+1179,  Dimitra Nikolaou  ,dimitra.nikolaou@acme-demo.example,6976066377,Human Resources,Eleni Markou,2018-02-22,1600,0
+1170,Sofia Dimitriou,sofia.dimitriou@acme-demo.example,6951676565,IT,Anna Vlachos,2016-12-07,2600,0
+1013,Yannis Vlachos,yannis.vlachos@acme-demo.example,6912378991,IT,Anna Vlachos,2015-12-08,3450,1
+1073,KATERINA RAPTIS,katerina.raptis@acme-demo.example,6929203221,IT,Anna Vlachos,2013-03-09,3450 EUR,1
+1014,  Giorgos Ioannou ,giorgos.ioannou@acme-demo.example,6967-300245,Human Resources,Eleni Markou,2018-01-14,1500,1
+1193,Dimitra Markou,dimitra.markouacme-demo.example,6945342826,Human Resources,Eleni Markou,2018-09-25,1600,1
+1047,Stelios Ioannou,stelios.ioannou@acme-demo.example,6980360144,IT,Anna Vlachos,02/01/2021,3200,TRUE
+1115,Kostas Zervas,kostas.zervas@acme-demo.exmaple,6954804693, Sales,Kostas Zervas,2020-07-21,1400,0
+1086,Eleni Antoniou,ELENI.ANTONIOU@ACME-DEMO.EXAMPLE ,6904539522,logistics,Sofia Pappas,31/02/2019,1400,1
+1184,Eleni  Raptis,eleni.raptisacme-demo.example,6920592875,HR,Eleni Markou,2023-03-25,,0
+1040,  Petros Georgiou ,petros.georgiou@acme-demo.example,6997232132,Human Resources,Eleni Markou,2023-07-19,1450,1
+1196,Kostas Antoniou,kostas.antoniou@acme-demo.example,6903409585,finance ,Petros Raptis,2020-10-16,2150,1
+1017,  Stelios Pappas  ,stelios.pappas@acme-demo.example,6917160790,Finance,Petros Raptis,2019-11-22,,0
+1030,Katerina Nikolaou,katerina.nikolaou@acme-demo.example,6987791378,Sales,Kostas Zervas,2023-08-02,"1,500",1
+1035,Stelios Pappas,stelios.pappas@acme-demo.example,6930455397,Human Resources,Eleni Markou,2015-06-28,1700,1
+1042,Sofia Ioannou,sofia.ioannou@acme-demo.example,+30 -690 3267556,LOGISTICS,Sofia Pappas,2012-04-18,€1750,TRUE
+1230,Stelios Raptis,stelios.raptis@acme-demo.exmaple,6934-391895,Logistics,Sofia Pappas,04/10/2021,1900,0
+1037,Katerina Markou,katerina.markou@acme-demo.example,6989923525,Finance,Petros Raptis,2016-11-05,2400,1
+1212,Kostas Vlachos,kostas.vlachos@acme-demo.example,6904-870140,Sales,Kostas Zervas,17 Mar 2015,1350,1
+1044,Anna Georgiou,anna.georgiou@acme-demo.example,6958562632,Finance,Petros Raptis,27/12/2014,2200,1
+1001,Petros Markou,petros.markou@acme-demo.example,6993287921,Sales,Kostas Zervas,2023-05-23,"2,000",0
+1142,"ANTONIOU, STELIOS",stelios.antoniou@acme-demo.example,6975441591,Logistics,Sofia Pappas,2020-03-06,1600,1
+1164,KATERINA VLACHOS,katerina.vlachosacme-demo.example,6920550156,H.R.,Eleni Markou,06/07/2022,,1
+1099,  Anna Nikolaou  ,anna.nikolaou@acme-demo.example,6917178180,,Petros Raptis,2014-12-21,2000,1
+1095,"Raptis, Kostas",kostas.raptis@acme-demo.example,6907545727,Finance,Petros Raptis,2018-11-13,1650,1
+1080,Maria Vlachos,MARIA.VLACHOS@ACME-DEMO.EXAMPLE ,6930216615,LOGISTICS,Sofia Pappas,2014-04-02,1300,0
+1076,NIKOS MARKOU,nikos.markou@acme-demo.example,6951216717,IT,Anna Vlachos,2013-07-03,3250,1
+1167,Nikos Markou,nikos.markou@acme-demo.example,6969916032,finance ,Petros Raptis,2015-11-23,1800,1
+1198,Katerina Raptis,katerina.raptis@acme-demo.example,6990243148,IT,Anna Vlachos,2017-09-19,3450,1
+1038,Giorgos Ioannou,,6932-1461,Finance,Petros Raptis,2015-01-02,1750,1
+1059,"Georgiou, Yannis",yannis.georgiou@acme-demo.example,6981699774,Sales,Kostas Zervas,05/10/2013,1800,1
+1155,Eleni Raptis,eleni.raptis@acme-demo.example,6941459954, Sales,Kostas Zervas,23/11/2014,1350,1
+1026,Giorgos Dimitriou,giorgos.dimitriou@acme-demo.example,6989263166,Information Technology,Anna Vlachos,2023-09-03,3500,1
+1062,Nikos Antoniou,nikos.antoniou@acme-demo.example,696963956,IT,Anna Vlachos,2020-02-24,1850,TRUE
+1146,Nikos Zervas,nikos.zervas@acme-demo.example,6980260399,IT,Anna Vlachos,05 Jan 2020,2350,1
+1174,  Petros Georgiou,petros.georgiou@acme-demo.example,6913494656,Logistics,Sofia Pappas,2013-03-10,1750,1
+1139,Petros Raptis,petros.raptis@acme-demo.example,6928114508,,Eleni Markou,2012-08-07,1650€,1
+1039,Giorgos Zervas,giorgos.zervas@acme-demo.example,6995518583,Human Resources,Eleni Markou,04 Jul 2016,1550,Yes
+1174,  Petros Georgiou,petros.georgiou@acme-demo.example,6913494656,Logistics,Sofia Pappas,2013-03-10,1750,1
+1207,Maria Ioannou,maria.ioannou@acme-demo.example,6991702502,sales,Kostas Zervas,31/02/2019,2550,1
+1137,  NIKOS PAPPAS ,,6925723670,IT,Anna Vlachos,2012-02-02,2050,0
+1103,Nikos Raptis,nikos.raptis@acme-demo.example,6984347839,Sales,Kostas Zervas,2021-11-17,1650,0
+1180,Stelios Zervas,stelios.zervas@acme-demo.example,6982953052,Logistics,Sofia Pappas,2014-05-12,1950,1
+1012,  Petros Raptis,petros.raptis@acme-demo.example,6911084364,Human Resources,Eleni Markou,23/01/2013,2050,0
+1031,Stelios Markou,stelios.markou@acme-demo.example,6984469342,Finance,Petros Raptis,2023-07-14,2400,1
+1021,Sofia Dimitriou,sofia.dimitriou@acme-demo.example,6933639532,Finance,Petros Raptis,2021-08-30,2600,1
+1092,Dimitra Zervas,,6983846315,Human Resources,Eleni Markou,2014-05-13,2150,0
+1123,Kostas Antoniou,kostas.antoniou@acme-demo.example,6927695509,IT,Anna Vlachos,2017-11-15,2750,1
+1226,Yannis  Vlachos,YANNIS.VLACHOS@ACME-DEMO.EXAMPLE ,6916791337,Sales,Kostas Zervas,2020-08-04,1300,1
+1102,"Markou, Nikos",nikos.markou@acme-demo.example,6908488829,IT,Anna Vlachos,2022-11-04,2800,Y
+1239,  Giorgos Markou,giorgos.markou@acme-demo.example,6925762292,FINANCE,Petros Raptis,2019-03-02,2550,0
+1176,"Vlachos, Maria",maria.vlachos@acme-demo.example,6982509398,Human Resources,Eleni Markou,2013-11-17,2000,Yes
+1101,STELIOS MARKOU,stelios.markou@acme-demo.example,6909796070,Human Resources,Eleni Markou,2015-05-20,€1650,1
+1072,Kostas Vlachos,kostas.vlachos@acme-demo.example,6992625248,Finance,Petros Raptis,2021-06-14,2700,1
+1206,ELENI VLACHOS,eleni.vlachos@acme-demo.example,6980420263,Human Resources,Eleni Markou,25/12/2020,0,1
+1108,Yannis Nikolaou,yannis.nikolaou@acme-demo.example,6980036821,Finance,Petros Raptis,2022-03-18,2750,N
+1130,KOSTAS DIMITRIOU,kostas.dimitriou@acme-demo.example,6944552539,Sales,Kostas Zervas,2020-10-18,,1
+1228,Stelios  Dimitriou,stelios.dimitriou@acme-demo.example,6963765390, Sales,Kostas Zervas,2020-03-15,1600,0
+1117,"VLACHOS, KOSTAS",kostas.vlachos@acme-demo.example,6948762685,Sales,Kostas Zervas,2016-08-04,1500,1
+1019,Petros Markou,petros.markou@acme-demo.example,6991703179,H.R.,Eleni Markou,16/12/2018,1400,0
+1075,Giorgos Georgiou,GIORGOS.GEORGIOU@ACME-DEMO.EXAMPLE ,6986872454,Sales,Kostas Zervas,2012-10-31,€1600,0
+1187,Eleni Markou,eleni.markou@acme-demo.example,6948247140,IT,Anna Vlachos,2018-06-04,2700,1
+1203,Kostas Georgiou,kostas.georgiou@acme-demo.example,6925014529,IT,Anna Vlachos,09 Aug 2013,2250,1
+1025,  Nikos Markou  ,nikos.markou@acme-demo.example,6937420780,IT,Anna Vlachos,10 Jun 2016,2000,1
+1175,Anna Raptis,anna.raptis@acme-demo.example,6934505224,Human Resources,Eleni Markou,2020-11-23,1500,1
+1094,Maria Dimitriou,maria.dimitriou@acme-demo.example,+30 690 5217786,Finance,Petros Raptis,2018-09-17,2750,1
+1156,Maria Georgiou,maria.georgiou@acme-demo.example,6946321465,Finance,Petros Raptis,2020-01-30,"2,750",0
+1093,YANNIS NIKOLAOU,yannis.nikolaou@acme-demo.example,6991118218,Finance,Petros Raptis,2021-06-15,2600,0
+1034,Petros Nikolaou,petros.nikolaou@acme-demo.example,6985136904,,Anna Vlachos,2022-09-08,€3150,1
+1138,Kostas Markou,kostas.markou@acme-demo.example,6938994434,Sales,Kostas Zervas,17 Apr 2013,2150,TRUE
+1016,Maria Pappas,maria.pappas@acme-demo.example,6914521178,Logistics,Sofia Pappas,2022-10-25,1300,1
+1069,Maria Antoniou,maria.antoniou@acme-demo.example,6953939798,Human Resources,Eleni Markou,2016-02-20,1700,TRUE
+1236,Stelios Dimitriou,stelios.dimitriou@acme-demo.example,6908566249,Finance,Petros Raptis,2023-07-09,215000,1
+1041,Anna Georgiou,anna.georgiou@acme-demo.example,6971156768,Logistics,Sofia Pappas,2015-01-06,1250,1
+1131,Yannis Zervas,yannis.zervas@acme-demo.example,6922369432,Finance,Petros Raptis,12 Jan 2018,2550,1
+1233,Dimitra Nikolaou,dimitra.nikolaou@acme-demo.example,6980495875,Human Resources,Eleni Markou,2019-04-14,1600,Yes
+1154,  Stelios Ioannou ,stelios.ioannou@acme-demo.example,6905549332,Logistics,Sofia Pappas,2020-06-25,1850,Yes
+1124,Nikos Pappas,nikos.pappas@acme-demo.example,6996141776,Logistics,Sofia Pappas,2021-03-20,2050,N
+1068,DIMITRA DIMITRIOU,dimitra.dimitriou@acme-demo.example,6941422070,I.T.,Anna Vlachos,2022-07-29,1950 EUR,0
+1219,Kostas Pappas,kostas.pappas@acme-demo.example,6970514387,Human Resources,Eleni Markou,2018-10-17,1850.00,1
+1122,Nikos Zervas,nikos.zervas@acme-demo.example,6979475410,it,Anna Vlachos,16 Jun 2020,1950,Yes
+1113,Giorgos Markou,giorgos.markou@acme-demo.example,6904549082,Sales,Kostas Zervas,2013-08-19,1950,1
+1003,Giorgos Ioannou,giorgos.ioannou@acme-demo.example,6957938347,Logistics,Sofia Pappas,2022-05-28,€1200,1
+1055,Anna Dimitriou,anna.dimitriou@acme-demo.example,6933383000,LOGISTICS,Sofia Pappas,2018-04-01,1500,1
+1120,  KOSTAS DIMITRIOU  ,kostas.dimitriou@acme-demo.example,+30 693 2637253,Sales,Kostas Zervas,2018-04-11,2400,1
+1109,Dimitra Dimitriou,dimitra.dimitriou@acme-demo.example,6909344183,Sales,Kostas Zervas,2013-09-18,€1950,0
+1163,Katerina Ioannou,katerina.ioannou@acme-demo.example,6952861102,LOGISTICS,Sofia Pappas,2023-02-26,1500,1
+1084,Yannis Ioannou,yannis.ioannou@acme-demo.example,6931237965,Logistics,Sofia Pappas,2012-08-06,1500,1
+1199,Stelios Ioannou,stelios.ioannou@acme-demo.example,6918373068,Human Resources,Eleni Markou,2014-01-28,1750,1
+1114,DIMITRA  ZERVAS,dimitra.zervas@acme-demo.example,6915025231,Logistics,Sofia Pappas,2018-01-09,1500,1
+1074,ANNA RAPTIS,anna.raptis@acme-demo.example,6971988403,Logistics,Sofia Pappas,07/10/2022,€1350,0
